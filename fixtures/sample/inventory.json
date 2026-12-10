@@ -1,0 +1,607 @@
+{
+  "clusters": [
+    {
+      "id": "eks-a",
+      "provider": "eks",
+      "account": "account-a",
+      "profile": "aws-dev",
+      "credential_source": "identity-center",
+      "change_mode": "direct"
+    },
+    {
+      "id": "aks-a",
+      "provider": "aks",
+      "tenant": "tenant-a",
+      "subscription": "subscription-a",
+      "profile": "azure-dev",
+      "credential_source": "entra",
+      "change_mode": "direct"
+    },
+    {
+      "id": "eks-managed",
+      "provider": "eks",
+      "account": "account-b",
+      "profile": "aws-managed",
+      "credential_source": "aws-azure-login",
+      "change_mode": "ams-rfc"
+    }
+  ],
+  "workloads": [
+    {
+      "id": "eks-a/commerce/checkout",
+      "cluster_id": "eks-a",
+      "namespace": "commerce",
+      "name": "checkout",
+      "uid": "6af050d5-937e-56f3-8843-48a80b5dcd03",
+      "entity_ref": "component:default/checkout"
+    },
+    {
+      "id": "aks-a/commerce/checkout",
+      "cluster_id": "aks-a",
+      "namespace": "commerce",
+      "name": "checkout",
+      "uid": "bc563615-497e-585e-93f2-98f2b6c2aaff",
+      "entity_ref": "component:default/checkout"
+    },
+    {
+      "id": "eks-managed/commerce/checkout",
+      "cluster_id": "eks-managed",
+      "namespace": "commerce",
+      "name": "checkout",
+      "uid": "2812b25a-e608-5fd6-8749-394e4d639b78",
+      "entity_ref": "component:default/checkout"
+    },
+    {
+      "id": "eks-a/commerce/payments",
+      "cluster_id": "eks-a",
+      "namespace": "commerce",
+      "name": "payments",
+      "uid": "b3afa601-c5e9-5d92-a5b6-13584d3705df",
+      "entity_ref": "component:default/payments"
+    },
+    {
+      "id": "aks-a/commerce/payments",
+      "cluster_id": "aks-a",
+      "namespace": "commerce",
+      "name": "payments",
+      "uid": "83ebea65-694d-567c-931d-f5f7660a179f",
+      "entity_ref": "component:default/payments"
+    },
+    {
+      "id": "eks-managed/commerce/payments",
+      "cluster_id": "eks-managed",
+      "namespace": "commerce",
+      "name": "payments",
+      "uid": "d1f3869a-0a49-5c1b-abea-5e7a3c6952ab",
+      "entity_ref": "component:default/payments"
+    },
+    {
+      "id": "eks-a/commerce/basket",
+      "cluster_id": "eks-a",
+      "namespace": "commerce",
+      "name": "basket",
+      "uid": "be948eb0-b812-513e-a7ce-488c6a06f195",
+      "entity_ref": "component:default/basket"
+    },
+    {
+      "id": "aks-a/commerce/basket",
+      "cluster_id": "aks-a",
+      "namespace": "commerce",
+      "name": "basket",
+      "uid": "bf1a8b52-6d24-53d4-b4d5-b4f8f3bf49f1",
+      "entity_ref": "component:default/basket"
+    },
+    {
+      "id": "eks-managed/commerce/basket",
+      "cluster_id": "eks-managed",
+      "namespace": "commerce",
+      "name": "basket",
+      "uid": "ecba5f74-1dc8-5a99-ba54-808eade70f45",
+      "entity_ref": "component:default/basket"
+    },
+    {
+      "id": "eks-a/commerce/orders",
+      "cluster_id": "eks-a",
+      "namespace": "commerce",
+      "name": "orders",
+      "uid": "db17c7b1-e549-5ffe-b02f-77e7d855e4dd",
+      "entity_ref": "component:default/orders"
+    },
+    {
+      "id": "aks-a/commerce/orders",
+      "cluster_id": "aks-a",
+      "namespace": "commerce",
+      "name": "orders",
+      "uid": "a94d8968-6272-5a98-bc09-5b4eed8f3b84",
+      "entity_ref": "component:default/orders"
+    },
+    {
+      "id": "eks-managed/commerce/orders",
+      "cluster_id": "eks-managed",
+      "namespace": "commerce",
+      "name": "orders",
+      "uid": "8d2163c8-79b9-5d70-baf3-e057f7457396",
+      "entity_ref": "component:default/orders"
+    },
+    {
+      "id": "eks-a/commerce/catalogue",
+      "cluster_id": "eks-a",
+      "namespace": "commerce",
+      "name": "catalogue",
+      "uid": "575293bd-5776-511c-875f-df53c952ea35",
+      "entity_ref": "component:default/catalogue"
+    },
+    {
+      "id": "aks-a/commerce/catalogue",
+      "cluster_id": "aks-a",
+      "namespace": "commerce",
+      "name": "catalogue",
+      "uid": "5bc7c749-cafd-550a-9541-227b7b4c403f",
+      "entity_ref": "component:default/catalogue"
+    },
+    {
+      "id": "eks-managed/commerce/catalogue",
+      "cluster_id": "eks-managed",
+      "namespace": "commerce",
+      "name": "catalogue",
+      "uid": "a2a8c2fc-75bd-53b7-9e0e-d3106600c84d",
+      "entity_ref": "component:default/catalogue"
+    },
+    {
+      "id": "eks-a/commerce/prices",
+      "cluster_id": "eks-a",
+      "namespace": "commerce",
+      "name": "prices",
+      "uid": "e1d0dc81-8ea9-50ea-b22f-fcb72d21ae71",
+      "entity_ref": "component:default/prices"
+    },
+    {
+      "id": "aks-a/commerce/prices",
+      "cluster_id": "aks-a",
+      "namespace": "commerce",
+      "name": "prices",
+      "uid": "df910f39-9994-50f8-9ea0-26358b2dabbd",
+      "entity_ref": "component:default/prices"
+    },
+    {
+      "id": "eks-managed/commerce/prices",
+      "cluster_id": "eks-managed",
+      "namespace": "commerce",
+      "name": "prices",
+      "uid": "68a45506-cf0a-5d20-a9fb-77fe5f0a6e46",
+      "entity_ref": "component:default/prices"
+    },
+    {
+      "id": "eks-a/logistics/dispatch",
+      "cluster_id": "eks-a",
+      "namespace": "logistics",
+      "name": "dispatch",
+      "uid": "8f7899d3-9fe0-5949-8a12-a1dabf3e800a",
+      "entity_ref": "component:default/dispatch"
+    },
+    {
+      "id": "aks-a/logistics/dispatch",
+      "cluster_id": "aks-a",
+      "namespace": "logistics",
+      "name": "dispatch",
+      "uid": "32ba8d09-2b38-5d46-a24c-a5ce66fd29bc",
+      "entity_ref": "component:default/dispatch"
+    },
+    {
+      "id": "eks-managed/logistics/dispatch",
+      "cluster_id": "eks-managed",
+      "namespace": "logistics",
+      "name": "dispatch",
+      "uid": "a1849d8e-8ded-55e6-b41f-4babe9fd83c8",
+      "entity_ref": "component:default/dispatch"
+    },
+    {
+      "id": "eks-a/logistics/tracking",
+      "cluster_id": "eks-a",
+      "namespace": "logistics",
+      "name": "tracking",
+      "uid": "9e445bb2-8408-5d00-855e-5f14987fa72f",
+      "entity_ref": "component:default/tracking"
+    },
+    {
+      "id": "aks-a/logistics/tracking",
+      "cluster_id": "aks-a",
+      "namespace": "logistics",
+      "name": "tracking",
+      "uid": "3be2fee2-cacd-591d-856d-347041ab0d3b",
+      "entity_ref": "component:default/tracking"
+    },
+    {
+      "id": "eks-managed/logistics/tracking",
+      "cluster_id": "eks-managed",
+      "namespace": "logistics",
+      "name": "tracking",
+      "uid": "05f13e6e-813d-5500-a9d8-04ad47fc2804",
+      "entity_ref": "component:default/tracking"
+    },
+    {
+      "id": "eks-a/logistics/returns",
+      "cluster_id": "eks-a",
+      "namespace": "logistics",
+      "name": "returns",
+      "uid": "a75fe5be-d69e-5bc4-8eeb-9d4afc2cce4b",
+      "entity_ref": "component:default/returns"
+    },
+    {
+      "id": "aks-a/logistics/returns",
+      "cluster_id": "aks-a",
+      "namespace": "logistics",
+      "name": "returns",
+      "uid": "01e24ecc-72c6-55f4-bfa0-0fd358f2377d",
+      "entity_ref": "component:default/returns"
+    },
+    {
+      "id": "eks-managed/logistics/returns",
+      "cluster_id": "eks-managed",
+      "namespace": "logistics",
+      "name": "returns",
+      "uid": "6c1e8485-0f13-5420-8bc2-e5d2d6cc6df6",
+      "entity_ref": "component:default/returns"
+    },
+    {
+      "id": "eks-a/logistics/stock",
+      "cluster_id": "eks-a",
+      "namespace": "logistics",
+      "name": "stock",
+      "uid": "0877c210-a49f-56b3-8fe3-16338281cfc6",
+      "entity_ref": "component:default/stock"
+    },
+    {
+      "id": "aks-a/logistics/stock",
+      "cluster_id": "aks-a",
+      "namespace": "logistics",
+      "name": "stock",
+      "uid": "df204a45-dec3-56fc-af02-b08b38c2b3fb",
+      "entity_ref": "component:default/stock"
+    },
+    {
+      "id": "eks-managed/logistics/stock",
+      "cluster_id": "eks-managed",
+      "namespace": "logistics",
+      "name": "stock",
+      "uid": "513b3e2a-5241-53ed-8ae4-87c607a51414",
+      "entity_ref": "component:default/stock"
+    },
+    {
+      "id": "eks-a/logistics/picking",
+      "cluster_id": "eks-a",
+      "namespace": "logistics",
+      "name": "picking",
+      "uid": "bb86fb9a-4f3d-58a8-a703-27a0a65e86c7",
+      "entity_ref": "component:default/picking"
+    },
+    {
+      "id": "aks-a/logistics/picking",
+      "cluster_id": "aks-a",
+      "namespace": "logistics",
+      "name": "picking",
+      "uid": "42ae0c11-c638-533f-9b9d-0be8e3ae2ed4",
+      "entity_ref": "component:default/picking"
+    },
+    {
+      "id": "eks-managed/logistics/picking",
+      "cluster_id": "eks-managed",
+      "namespace": "logistics",
+      "name": "picking",
+      "uid": "c4ce07f6-e80f-5f26-8bf8-816f7b0542df",
+      "entity_ref": "component:default/picking"
+    },
+    {
+      "id": "eks-a/logistics/billing",
+      "cluster_id": "eks-a",
+      "namespace": "logistics",
+      "name": "billing",
+      "uid": "135ab2cc-feec-5d85-a9a9-665b4289908f",
+      "entity_ref": "component:default/billing"
+    },
+    {
+      "id": "aks-a/logistics/billing",
+      "cluster_id": "aks-a",
+      "namespace": "logistics",
+      "name": "billing",
+      "uid": "1832cb55-3973-5d53-9db6-ed8a34f7f285",
+      "entity_ref": "component:default/billing"
+    },
+    {
+      "id": "eks-managed/logistics/billing",
+      "cluster_id": "eks-managed",
+      "namespace": "logistics",
+      "name": "billing",
+      "uid": "8f13400a-d08a-5b27-8ed6-97f07617525e",
+      "entity_ref": "component:default/billing"
+    },
+    {
+      "id": "eks-a/platform/gateway",
+      "cluster_id": "eks-a",
+      "namespace": "platform",
+      "name": "gateway",
+      "uid": "2a9e4816-8a60-56aa-a72a-6a4773890c4f",
+      "entity_ref": "component:default/gateway"
+    },
+    {
+      "id": "aks-a/platform/gateway",
+      "cluster_id": "aks-a",
+      "namespace": "platform",
+      "name": "gateway",
+      "uid": "00652e96-e70b-53fe-a788-226af8cd4f1a",
+      "entity_ref": "component:default/gateway"
+    },
+    {
+      "id": "eks-managed/platform/gateway",
+      "cluster_id": "eks-managed",
+      "namespace": "platform",
+      "name": "gateway",
+      "uid": "9a0e4939-2ee4-5f1c-845a-8a84c70dd1f4",
+      "entity_ref": "component:default/gateway"
+    },
+    {
+      "id": "eks-a/platform/signing",
+      "cluster_id": "eks-a",
+      "namespace": "platform",
+      "name": "signing",
+      "uid": "c1c0fa7e-5dad-50a7-be5f-80bba73e04be",
+      "entity_ref": "component:default/signing"
+    },
+    {
+      "id": "aks-a/platform/signing",
+      "cluster_id": "aks-a",
+      "namespace": "platform",
+      "name": "signing",
+      "uid": "61c23606-459c-52b2-8b48-1b7e8b87e4d5",
+      "entity_ref": "component:default/signing"
+    },
+    {
+      "id": "eks-managed/platform/signing",
+      "cluster_id": "eks-managed",
+      "namespace": "platform",
+      "name": "signing",
+      "uid": "4b50c451-e59d-52e6-b932-9e5eeeded01e",
+      "entity_ref": "component:default/signing"
+    },
+    {
+      "id": "eks-a/platform/scheduler",
+      "cluster_id": "eks-a",
+      "namespace": "platform",
+      "name": "scheduler",
+      "uid": "85473a73-d330-59a0-aca5-2c587928c186",
+      "entity_ref": "component:default/scheduler"
+    },
+    {
+      "id": "aks-a/platform/scheduler",
+      "cluster_id": "aks-a",
+      "namespace": "platform",
+      "name": "scheduler",
+      "uid": "b24c8c08-1706-5df5-91bb-042fc1e81242",
+      "entity_ref": "component:default/scheduler"
+    },
+    {
+      "id": "eks-managed/platform/scheduler",
+      "cluster_id": "eks-managed",
+      "namespace": "platform",
+      "name": "scheduler",
+      "uid": "458a6567-df4b-572c-89ea-294b244f5cc6",
+      "entity_ref": "component:default/scheduler"
+    },
+    {
+      "id": "eks-a/platform/identity",
+      "cluster_id": "eks-a",
+      "namespace": "platform",
+      "name": "identity",
+      "uid": "1d58faaf-aff9-580d-bdeb-2e5125f068d5",
+      "entity_ref": "component:default/identity"
+    },
+    {
+      "id": "aks-a/platform/identity",
+      "cluster_id": "aks-a",
+      "namespace": "platform",
+      "name": "identity",
+      "uid": "440e67ef-e719-5e7f-b4cc-0e2f9de56145",
+      "entity_ref": "component:default/identity"
+    },
+    {
+      "id": "eks-managed/platform/identity",
+      "cluster_id": "eks-managed",
+      "namespace": "platform",
+      "name": "identity",
+      "uid": "9e85ef8f-249b-523f-994d-26eb07dd351e",
+      "entity_ref": "component:default/identity"
+    },
+    {
+      "id": "eks-a/platform/secrets-sync",
+      "cluster_id": "eks-a",
+      "namespace": "platform",
+      "name": "secrets-sync",
+      "uid": "1c3f50f8-fdba-55ae-9ed5-8ecd25d550bf",
+      "entity_ref": "component:default/secrets-sync"
+    },
+    {
+      "id": "aks-a/platform/secrets-sync",
+      "cluster_id": "aks-a",
+      "namespace": "platform",
+      "name": "secrets-sync",
+      "uid": "9a98962f-c61a-53af-a288-bbadcccea4cd",
+      "entity_ref": "component:default/secrets-sync"
+    },
+    {
+      "id": "eks-managed/platform/secrets-sync",
+      "cluster_id": "eks-managed",
+      "namespace": "platform",
+      "name": "secrets-sync",
+      "uid": "192c9301-bfee-517b-b1c6-84cdb7a67b67",
+      "entity_ref": "component:default/secrets-sync"
+    },
+    {
+      "id": "eks-a/platform/backup",
+      "cluster_id": "eks-a",
+      "namespace": "platform",
+      "name": "backup",
+      "uid": "3fdee848-31d0-5b09-91d3-50d12e3ad2cc",
+      "entity_ref": "component:default/backup"
+    },
+    {
+      "id": "aks-a/platform/backup",
+      "cluster_id": "aks-a",
+      "namespace": "platform",
+      "name": "backup",
+      "uid": "835337b8-1132-5d66-8a9b-c6f756d5b0d7",
+      "entity_ref": "component:default/backup"
+    },
+    {
+      "id": "eks-managed/platform/backup",
+      "cluster_id": "eks-managed",
+      "namespace": "platform",
+      "name": "backup",
+      "uid": "ab735456-ad61-52f0-bce4-e81145f5a73f",
+      "entity_ref": "component:default/backup"
+    },
+    {
+      "id": "eks-a/support/helpdesk",
+      "cluster_id": "eks-a",
+      "namespace": "support",
+      "name": "helpdesk",
+      "uid": "7b90f168-f4ae-58fc-a70c-6a61caba3fd9",
+      "entity_ref": "component:default/helpdesk"
+    },
+    {
+      "id": "aks-a/support/helpdesk",
+      "cluster_id": "aks-a",
+      "namespace": "support",
+      "name": "helpdesk",
+      "uid": "b6bcfca7-149d-5521-a9a0-e6090eee186c",
+      "entity_ref": "component:default/helpdesk"
+    },
+    {
+      "id": "eks-managed/support/helpdesk",
+      "cluster_id": "eks-managed",
+      "namespace": "support",
+      "name": "helpdesk",
+      "uid": "fa8de1c3-366e-5f76-8b04-c898752a0901",
+      "entity_ref": "component:default/helpdesk"
+    },
+    {
+      "id": "eks-a/support/exports",
+      "cluster_id": "eks-a",
+      "namespace": "support",
+      "name": "exports",
+      "uid": "852e149e-b039-54b0-a054-c76054817fea",
+      "entity_ref": "component:default/exports"
+    },
+    {
+      "id": "aks-a/support/exports",
+      "cluster_id": "aks-a",
+      "namespace": "support",
+      "name": "exports",
+      "uid": "e6868fbd-85a9-5a7f-b447-b61c8610c470",
+      "entity_ref": "component:default/exports"
+    },
+    {
+      "id": "eks-managed/support/exports",
+      "cluster_id": "eks-managed",
+      "namespace": "support",
+      "name": "exports",
+      "uid": "8cc7efb2-8ab1-51ab-992a-cf8e7592b8f5",
+      "entity_ref": "component:default/exports"
+    },
+    {
+      "id": "eks-a/support/notifications",
+      "cluster_id": "eks-a",
+      "namespace": "support",
+      "name": "notifications",
+      "uid": "39fc1095-07a9-59b1-be0b-fa9010d7b5c3",
+      "entity_ref": "component:default/notifications"
+    },
+    {
+      "id": "aks-a/support/notifications",
+      "cluster_id": "aks-a",
+      "namespace": "support",
+      "name": "notifications",
+      "uid": "24fb1a09-3f50-5b3c-828d-0e320250cf01",
+      "entity_ref": "component:default/notifications"
+    },
+    {
+      "id": "eks-managed/support/notifications",
+      "cluster_id": "eks-managed",
+      "namespace": "support",
+      "name": "notifications",
+      "uid": "6a11cbd7-c659-5fef-b45d-b4be8be02e54",
+      "entity_ref": "component:default/notifications"
+    },
+    {
+      "id": "eks-a/support/subscriptions",
+      "cluster_id": "eks-a",
+      "namespace": "support",
+      "name": "subscriptions",
+      "uid": "c9ffcaba-5981-5adb-b482-739e7cd6f1da",
+      "entity_ref": "component:default/subscriptions"
+    },
+    {
+      "id": "aks-a/support/subscriptions",
+      "cluster_id": "aks-a",
+      "namespace": "support",
+      "name": "subscriptions",
+      "uid": "465c813f-7c44-5209-8eab-9c3bccbdf6b0",
+      "entity_ref": "component:default/subscriptions"
+    },
+    {
+      "id": "eks-managed/support/subscriptions",
+      "cluster_id": "eks-managed",
+      "namespace": "support",
+      "name": "subscriptions",
+      "uid": "7c69b3d7-5c8e-53aa-b579-0cf3bc6d2ef9",
+      "entity_ref": "component:default/subscriptions"
+    },
+    {
+      "id": "eks-a/support/reporting",
+      "cluster_id": "eks-a",
+      "namespace": "support",
+      "name": "reporting",
+      "uid": "898446a3-8904-577d-b47f-c0d68ccaf3eb",
+      "entity_ref": "component:default/reporting"
+    },
+    {
+      "id": "aks-a/support/reporting",
+      "cluster_id": "aks-a",
+      "namespace": "support",
+      "name": "reporting",
+      "uid": "c8edd81b-d503-5d05-8952-35ef901dcea6",
+      "entity_ref": "component:default/reporting"
+    },
+    {
+      "id": "eks-managed/support/reporting",
+      "cluster_id": "eks-managed",
+      "namespace": "support",
+      "name": "reporting",
+      "uid": "1a68c922-309e-5530-94d8-1a38dbd98bc2",
+      "entity_ref": "component:default/reporting"
+    },
+    {
+      "id": "eks-a/support/webhooks",
+      "cluster_id": "eks-a",
+      "namespace": "support",
+      "name": "webhooks",
+      "uid": "88ac24c9-0a26-55eb-a046-946b31adcf32",
+      "entity_ref": "component:default/webhooks"
+    },
+    {
+      "id": "aks-a/support/webhooks",
+      "cluster_id": "aks-a",
+      "namespace": "support",
+      "name": "webhooks",
+      "uid": "da6b1980-befb-552e-9a32-d3f7908a37c2",
+      "entity_ref": "component:default/webhooks"
+    },
+    {
+      "id": "eks-managed/support/webhooks",
+      "cluster_id": "eks-managed",
+      "namespace": "support",
+      "name": "webhooks",
+      "uid": "dc544f73-a184-5335-b3d0-4a83c8b28530",
+      "entity_ref": "component:default/webhooks"
+    }
+  ]
+}

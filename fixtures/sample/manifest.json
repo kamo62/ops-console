@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "seed": 42,
+  "telemetry_rows": 2048,
+  "sha256": {
+    "backstage.json": "534ae5b96e4cc59f1e2b4977eb438add5c7ceca99c239590cac30edfe3484551",
+    "incidents.json": "1cd33d46a2294aef70cd6ba3e7c3282a3357b0520efed239ac5c5d7071659656",
+    "inventory.json": "88278f97079aa4778a818bf8297aa1c48c6075cc9cb22421e7535197ec6aa126",
+    "operations.json": "29a79edd20618ac470febafb6483470f204ad3a340d69d89d012d9631be94f37",
+    "telemetry.ndjson.gz": "ec1082517ce24e7ee38ae96e916d197a81a6be5c50ce7eb636f3824241238785"
+  }
+}

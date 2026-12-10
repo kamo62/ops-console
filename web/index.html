@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Inspect synthetic Kubernetes workloads and incident evidence across clusters.">
+  <title>Ops Console</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to service details</a>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Ops Console</div>
+    <span class="offline"><span aria-hidden="true"></span>Offline / synthetic data</span>
+  </header>
+
+  <div class="shell">
+    <aside class="rail">
+      <h2 id="catalog-heading">Service catalog</h2>
+      <label class="visually-hidden" for="search">Filter services by name or owner</label>
+      <input type="search" id="search" placeholder="Filter services" autocomplete="off">
+      <nav class="catalog" aria-labelledby="catalog-heading">
+        <ul id="services"></ul>
+      </nav>
+      <p class="catalog-count" id="catalog-count" role="status"></p>
+    </aside>
+
+    <main id="main" tabindex="-1">
+      <p id="announcement" class="visually-hidden" role="status"></p>
+      <p id="error" class="error" role="alert" hidden></p>
+      <p id="loading">Loading service catalog…</p>
+      <div id="workspace" hidden>
+        <header class="workspace-heading">
+          <div>
+            <h1 id="service-name"></h1>
+            <p id="owner" class="owner"></p>
+          </div>
+          <div class="capture">
+            <label for="capture">Evidence capture</label>
+            <select id="capture"></select>
+          </div>
+        </header>
+
+        <div id="evidence-workspace" class="workspace-grid">
+          <div class="inventory">
+            <section class="panel" aria-labelledby="workloads-heading">
+              <div class="panel-heading">
+                <h2 id="workloads-heading">Deployments</h2>
+                <p id="capture-time"></p>
+              </div>
+              <div class="table-scroll" role="region" aria-label="Deployment table" tabindex="0">
+                <table>
+                  <thead><tr>
+                    <th scope="col">Cluster</th><th scope="col">Namespace</th>
+                    <th scope="col">Ready / desired</th><th scope="col">Rollout</th>
+                  </tr></thead>
+                  <tbody id="workloads"></tbody>
+                </table>
+              </div>
+            </section>
+            <div id="target"></div>
+          </div>
+          <section class="evidence" aria-labelledby="evidence-heading">
+            <header>
+              <h2 id="evidence-heading">Incident evidence</h2>
+              <span id="evidence-cluster" class="evidence-cluster"></span>
+            </header>
+            <div id="evidence"></div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
