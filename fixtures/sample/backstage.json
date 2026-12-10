@@ -1,0 +1,550 @@
+[
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Group",
+    "metadata": {
+      "name": "commerce"
+    },
+    "spec": {
+      "type": "team",
+      "children": []
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "checkout",
+      "annotations": {
+        "backstage.io/kubernetes-id": "checkout"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/checkout",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/commerce"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "payments",
+      "annotations": {
+        "backstage.io/kubernetes-id": "payments"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/payments",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/commerce"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "basket",
+      "annotations": {
+        "backstage.io/kubernetes-id": "basket"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/basket",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/commerce"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "orders",
+      "annotations": {
+        "backstage.io/kubernetes-id": "orders"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/orders",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/commerce"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "catalogue",
+      "annotations": {
+        "backstage.io/kubernetes-id": "catalogue"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/catalogue",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/commerce"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "prices",
+      "annotations": {
+        "backstage.io/kubernetes-id": "prices"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/prices",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/commerce"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Group",
+    "metadata": {
+      "name": "logistics"
+    },
+    "spec": {
+      "type": "team",
+      "children": []
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "dispatch",
+      "annotations": {
+        "backstage.io/kubernetes-id": "dispatch"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/dispatch",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/logistics"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "tracking",
+      "annotations": {
+        "backstage.io/kubernetes-id": "tracking"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/tracking",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/logistics"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "returns",
+      "annotations": {
+        "backstage.io/kubernetes-id": "returns"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/returns",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/logistics"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "stock",
+      "annotations": {
+        "backstage.io/kubernetes-id": "stock"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/stock",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/logistics"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "picking",
+      "annotations": {
+        "backstage.io/kubernetes-id": "picking"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/picking",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/logistics"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "billing",
+      "annotations": {
+        "backstage.io/kubernetes-id": "billing"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/billing",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/logistics"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Group",
+    "metadata": {
+      "name": "platform"
+    },
+    "spec": {
+      "type": "team",
+      "children": []
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "gateway",
+      "annotations": {
+        "backstage.io/kubernetes-id": "gateway"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/gateway",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/platform"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "signing",
+      "annotations": {
+        "backstage.io/kubernetes-id": "signing"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/signing",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/platform"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "scheduler",
+      "annotations": {
+        "backstage.io/kubernetes-id": "scheduler"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/scheduler",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/platform"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "identity",
+      "annotations": {
+        "backstage.io/kubernetes-id": "identity"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/identity",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/platform"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "secrets-sync",
+      "annotations": {
+        "backstage.io/kubernetes-id": "secrets-sync"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/secrets-sync",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/platform"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "backup",
+      "annotations": {
+        "backstage.io/kubernetes-id": "backup"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/backup",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/platform"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Group",
+    "metadata": {
+      "name": "support"
+    },
+    "spec": {
+      "type": "team",
+      "children": []
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "helpdesk",
+      "annotations": {
+        "backstage.io/kubernetes-id": "helpdesk"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/helpdesk",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/support"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "exports",
+      "annotations": {
+        "backstage.io/kubernetes-id": "exports"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/exports",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/support"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "notifications",
+      "annotations": {
+        "backstage.io/kubernetes-id": "notifications"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/notifications",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/support"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "subscriptions",
+      "annotations": {
+        "backstage.io/kubernetes-id": "subscriptions"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/subscriptions",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/support"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "reporting",
+      "annotations": {
+        "backstage.io/kubernetes-id": "reporting"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/reporting",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/support"
+    }
+  },
+  {
+    "apiVersion": "backstage.io/v1alpha1",
+    "kind": "Component",
+    "metadata": {
+      "name": "webhooks",
+      "annotations": {
+        "backstage.io/kubernetes-id": "webhooks"
+      },
+      "links": [
+        {
+          "url": "https://runbooks.example.invalid/webhooks",
+          "title": "Runbook"
+        }
+      ]
+    },
+    "spec": {
+      "type": "service",
+      "lifecycle": "experimental",
+      "owner": "group:default/support"
+    }
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "incidents": {
+    "I01": {"assessment": "healthy", "target_id": "aks-a/commerce/checkout"},
+    "I02": {"assessment": "image_pull_failure", "target_id": "aks-a/commerce/checkout", "evidence_reason": "ImagePullBackOff"},
+    "I03": {"assessment": "repeated_container_exit", "target_id": "aks-a/commerce/checkout", "evidence_reason": "CrashLoopBackOff"},
+    "I04": {"assessment": "degraded_dependency", "target_id": "aks-a/commerce/checkout", "dependency_id": "aks-a/commerce/payments", "trace_id": "a0000000000000000000000000000031"},
+    "I05": {"assessment": "unknown", "target_id": "aks-a/commerce/checkout", "unavailable_sources": ["kubernetes.pods", "traces"]}
+  },
+  "operations": {
+    "O01": {"decision": "verified", "writes": 1, "read_back": true, "write_target": "aks-a/commerce/checkout", "ready_replicas": 2},
+    "O02": {"decision": "object_replaced", "writes": 0},
+    "O03": {"decision": "verified", "writes": 1, "read_back": true, "write_target": "aks-a/commerce/checkout", "ready_replicas": 2},
+    "O04": {"decision": "outcome_unknown", "writes": 1, "read_back": true, "write_target": "aks-a/commerce/checkout"},
+    "O05": {"decision": "target_mismatch", "writes": 0},
+    "O06": {"decision": "approval_expired", "writes": 0},
+    "O07": {"decision": "handoff", "writes": 0, "route": "gitops_pr"},
+    "O08": {"decision": "handoff", "writes": 0, "route": "ams_rfc"},
+    "O09": {"decision": "sign_in_required", "writes": 0},
+    "O10": {"decision": "replan_required", "writes": 1, "write_target": "aks-a/commerce/checkout"}
+  }
+}

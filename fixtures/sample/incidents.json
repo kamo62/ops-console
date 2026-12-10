@@ -1,0 +1,655 @@
+[
+  {
+    "id": "I01",
+    "target_id": "aks-a/commerce/checkout",
+    "coverage": "complete",
+    "window": {
+      "start": "2026-01-15T10:00:00+00:00",
+      "end": "2026-01-15T10:02:00+00:00"
+    },
+    "deployments": {
+      "aks-a/commerce/checkout": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "metadata": {
+          "name": "checkout",
+          "namespace": "commerce",
+          "uid": "bc563615-497e-585e-93f2-98f2b6c2aaff",
+          "resourceVersion": "700",
+          "generation": 4,
+          "labels": {
+            "app": "checkout"
+          },
+          "annotations": {}
+        },
+        "spec": {
+          "replicas": 1,
+          "selector": {
+            "matchLabels": {
+              "app": "checkout"
+            }
+          },
+          "template": {
+            "metadata": {
+              "labels": {
+                "app": "checkout"
+              }
+            },
+            "spec": {
+              "containers": [
+                {
+                  "name": "app",
+                  "image": "registry.example.invalid/checkout:rev-4"
+                }
+              ]
+            }
+          }
+        },
+        "status": {
+          "observedGeneration": 4,
+          "readyReplicas": 1,
+          "availableReplicas": 1,
+          "updatedReplicas": 1
+        }
+      },
+      "eks-a/commerce/checkout": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "metadata": {
+          "name": "checkout",
+          "namespace": "commerce",
+          "uid": "6af050d5-937e-56f3-8843-48a80b5dcd03",
+          "resourceVersion": "700",
+          "generation": 4,
+          "labels": {
+            "app": "checkout"
+          },
+          "annotations": {}
+        },
+        "spec": {
+          "replicas": 1,
+          "selector": {
+            "matchLabels": {
+              "app": "checkout"
+            }
+          },
+          "template": {
+            "metadata": {
+              "labels": {
+                "app": "checkout"
+              }
+            },
+            "spec": {
+              "containers": [
+                {
+                  "name": "app",
+                  "image": "registry.example.invalid/checkout:rev-4"
+                }
+              ]
+            }
+          }
+        },
+        "status": {
+          "observedGeneration": 4,
+          "readyReplicas": 1,
+          "availableReplicas": 1,
+          "updatedReplicas": 1
+        }
+      }
+    },
+    "pods": [
+      {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "metadata": {
+          "name": "checkout-r4-a",
+          "namespace": "commerce",
+          "uid": "ff98a116-bfa8-55b9-97a5-876828049aab",
+          "labels": {
+            "app": "checkout"
+          }
+        },
+        "status": {
+          "phase": "Running",
+          "containerStatuses": [
+            {
+              "name": "app",
+              "ready": true,
+              "restartCount": 0,
+              "state": {
+                "running": {
+                  "startedAt": "2026-01-15T10:00:00+00:00"
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "events": [
+      {
+        "apiVersion": "events.k8s.io/v1",
+        "kind": "Event",
+        "metadata": {
+          "name": "event-15",
+          "namespace": "commerce"
+        },
+        "eventTime": "2026-01-15T10:00:15+00:00",
+        "reason": "Started",
+        "note": "Application container started",
+        "type": "Normal",
+        "action": "Observe",
+        "reportingController": "fixtures.example.invalid/kubelet",
+        "reportingInstance": "node-a",
+        "regarding": {
+          "kind": "Pod",
+          "name": "checkout-r4-a",
+          "namespace": "commerce",
+          "uid": "ff98a116-bfa8-55b9-97a5-876828049aab"
+        }
+      }
+    ],
+    "spans": []
+  },
+  {
+    "id": "I02",
+    "target_id": "aks-a/commerce/checkout",
+    "coverage": "complete",
+    "window": {
+      "start": "2026-01-15T10:00:00+00:00",
+      "end": "2026-01-15T10:02:00+00:00"
+    },
+    "deployments": {
+      "aks-a/commerce/checkout": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "metadata": {
+          "name": "checkout",
+          "namespace": "commerce",
+          "uid": "bc563615-497e-585e-93f2-98f2b6c2aaff",
+          "resourceVersion": "700",
+          "generation": 4,
+          "labels": {
+            "app": "checkout"
+          },
+          "annotations": {}
+        },
+        "spec": {
+          "replicas": 1,
+          "selector": {
+            "matchLabels": {
+              "app": "checkout"
+            }
+          },
+          "template": {
+            "metadata": {
+              "labels": {
+                "app": "checkout"
+              }
+            },
+            "spec": {
+              "containers": [
+                {
+                  "name": "app",
+                  "image": "registry.example.invalid/checkout:rev-4"
+                }
+              ]
+            }
+          }
+        },
+        "status": {
+          "observedGeneration": 4,
+          "readyReplicas": 0,
+          "availableReplicas": 0,
+          "updatedReplicas": 1
+        }
+      },
+      "eks-a/commerce/checkout": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "metadata": {
+          "name": "checkout",
+          "namespace": "commerce",
+          "uid": "6af050d5-937e-56f3-8843-48a80b5dcd03",
+          "resourceVersion": "700",
+          "generation": 4,
+          "labels": {
+            "app": "checkout"
+          },
+          "annotations": {}
+        },
+        "spec": {
+          "replicas": 1,
+          "selector": {
+            "matchLabels": {
+              "app": "checkout"
+            }
+          },
+          "template": {
+            "metadata": {
+              "labels": {
+                "app": "checkout"
+              }
+            },
+            "spec": {
+              "containers": [
+                {
+                  "name": "app",
+                  "image": "registry.example.invalid/checkout:rev-4"
+                }
+              ]
+            }
+          }
+        },
+        "status": {
+          "observedGeneration": 4,
+          "readyReplicas": 1,
+          "availableReplicas": 1,
+          "updatedReplicas": 1
+        }
+      }
+    },
+    "pods": [
+      {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "metadata": {
+          "name": "checkout-r4-a",
+          "namespace": "commerce",
+          "uid": "ff98a116-bfa8-55b9-97a5-876828049aab",
+          "labels": {
+            "app": "checkout"
+          }
+        },
+        "status": {
+          "phase": "Pending",
+          "containerStatuses": [
+            {
+              "name": "app",
+              "ready": false,
+              "restartCount": 0,
+              "state": {
+                "waiting": {
+                  "reason": "ImagePullBackOff"
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "events": [
+      {
+        "apiVersion": "events.k8s.io/v1",
+        "kind": "Event",
+        "metadata": {
+          "name": "event-15",
+          "namespace": "commerce"
+        },
+        "eventTime": "2026-01-15T10:00:15+00:00",
+        "reason": "Failed",
+        "note": "Registry reports manifest missing for image revision",
+        "type": "Warning",
+        "action": "Observe",
+        "reportingController": "fixtures.example.invalid/kubelet",
+        "reportingInstance": "node-a",
+        "regarding": {
+          "kind": "Pod",
+          "name": "checkout-r4-a",
+          "namespace": "commerce",
+          "uid": "ff98a116-bfa8-55b9-97a5-876828049aab"
+        }
+      }
+    ],
+    "spans": []
+  },
+  {
+    "id": "I03",
+    "target_id": "aks-a/commerce/checkout",
+    "coverage": "complete",
+    "window": {
+      "start": "2026-01-15T10:00:00+00:00",
+      "end": "2026-01-15T10:02:00+00:00"
+    },
+    "deployments": {
+      "aks-a/commerce/checkout": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "metadata": {
+          "name": "checkout",
+          "namespace": "commerce",
+          "uid": "bc563615-497e-585e-93f2-98f2b6c2aaff",
+          "resourceVersion": "700",
+          "generation": 4,
+          "labels": {
+            "app": "checkout"
+          },
+          "annotations": {}
+        },
+        "spec": {
+          "replicas": 1,
+          "selector": {
+            "matchLabels": {
+              "app": "checkout"
+            }
+          },
+          "template": {
+            "metadata": {
+              "labels": {
+                "app": "checkout"
+              }
+            },
+            "spec": {
+              "containers": [
+                {
+                  "name": "app",
+                  "image": "registry.example.invalid/checkout:rev-4"
+                }
+              ]
+            }
+          }
+        },
+        "status": {
+          "observedGeneration": 4,
+          "readyReplicas": 0,
+          "availableReplicas": 0,
+          "updatedReplicas": 1
+        }
+      },
+      "eks-a/commerce/checkout": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "metadata": {
+          "name": "checkout",
+          "namespace": "commerce",
+          "uid": "6af050d5-937e-56f3-8843-48a80b5dcd03",
+          "resourceVersion": "700",
+          "generation": 4,
+          "labels": {
+            "app": "checkout"
+          },
+          "annotations": {}
+        },
+        "spec": {
+          "replicas": 1,
+          "selector": {
+            "matchLabels": {
+              "app": "checkout"
+            }
+          },
+          "template": {
+            "metadata": {
+              "labels": {
+                "app": "checkout"
+              }
+            },
+            "spec": {
+              "containers": [
+                {
+                  "name": "app",
+                  "image": "registry.example.invalid/checkout:rev-4"
+                }
+              ]
+            }
+          }
+        },
+        "status": {
+          "observedGeneration": 4,
+          "readyReplicas": 1,
+          "availableReplicas": 1,
+          "updatedReplicas": 1
+        }
+      }
+    },
+    "pods": [
+      {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "metadata": {
+          "name": "checkout-r4-a",
+          "namespace": "commerce",
+          "uid": "ff98a116-bfa8-55b9-97a5-876828049aab",
+          "labels": {
+            "app": "checkout"
+          }
+        },
+        "status": {
+          "phase": "Running",
+          "containerStatuses": [
+            {
+              "name": "app",
+              "ready": false,
+              "restartCount": 4,
+              "state": {
+                "waiting": {
+                  "reason": "CrashLoopBackOff"
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "events": [
+      {
+        "apiVersion": "events.k8s.io/v1",
+        "kind": "Event",
+        "metadata": {
+          "name": "event-15",
+          "namespace": "commerce"
+        },
+        "eventTime": "2026-01-15T10:00:15+00:00",
+        "reason": "BackOff",
+        "note": "Kubelet restarted the failing container",
+        "type": "Warning",
+        "action": "Observe",
+        "reportingController": "fixtures.example.invalid/kubelet",
+        "reportingInstance": "node-a",
+        "regarding": {
+          "kind": "Pod",
+          "name": "checkout-r4-a",
+          "namespace": "commerce",
+          "uid": "ff98a116-bfa8-55b9-97a5-876828049aab"
+        }
+      }
+    ],
+    "spans": []
+  },
+  {
+    "id": "I04",
+    "target_id": "aks-a/commerce/checkout",
+    "coverage": "complete",
+    "window": {
+      "start": "2026-01-15T10:00:00+00:00",
+      "end": "2026-01-15T10:02:00+00:00"
+    },
+    "deployments": {
+      "aks-a/commerce/checkout": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "metadata": {
+          "name": "checkout",
+          "namespace": "commerce",
+          "uid": "bc563615-497e-585e-93f2-98f2b6c2aaff",
+          "resourceVersion": "700",
+          "generation": 4,
+          "labels": {
+            "app": "checkout"
+          },
+          "annotations": {}
+        },
+        "spec": {
+          "replicas": 1,
+          "selector": {
+            "matchLabels": {
+              "app": "checkout"
+            }
+          },
+          "template": {
+            "metadata": {
+              "labels": {
+                "app": "checkout"
+              }
+            },
+            "spec": {
+              "containers": [
+                {
+                  "name": "app",
+                  "image": "registry.example.invalid/checkout:rev-4"
+                }
+              ]
+            }
+          }
+        },
+        "status": {
+          "observedGeneration": 4,
+          "readyReplicas": 1,
+          "availableReplicas": 1,
+          "updatedReplicas": 1
+        }
+      },
+      "aks-a/commerce/payments": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "metadata": {
+          "name": "payments",
+          "namespace": "commerce",
+          "uid": "83ebea65-694d-567c-931d-f5f7660a179f",
+          "resourceVersion": "700",
+          "generation": 4,
+          "labels": {
+            "app": "payments"
+          },
+          "annotations": {}
+        },
+        "spec": {
+          "replicas": 1,
+          "selector": {
+            "matchLabels": {
+              "app": "payments"
+            }
+          },
+          "template": {
+            "metadata": {
+              "labels": {
+                "app": "payments"
+              }
+            },
+            "spec": {
+              "containers": [
+                {
+                  "name": "app",
+                  "image": "registry.example.invalid/payments:rev-4"
+                }
+              ]
+            }
+          }
+        },
+        "status": {
+          "observedGeneration": 4,
+          "readyReplicas": 1,
+          "availableReplicas": 1,
+          "updatedReplicas": 1
+        }
+      }
+    },
+    "pods": [],
+    "events": [],
+    "rollouts": [
+      {
+        "target_id": "eks-a/commerce/checkout",
+        "at": "2026-01-15T10:00:38+00:00",
+        "revision": "rev-7"
+      }
+    ],
+    "spans": [
+      {
+        "target_id": "aks-a/commerce/checkout",
+        "trace_id": "a0000000000000000000000000000031",
+        "span_id": "a000000000000001",
+        "at": "2026-01-15T10:00:40+00:00",
+        "operation": "POST /checkout",
+        "duration_ms": 920,
+        "http_status": 504
+      },
+      {
+        "target_id": "aks-a/commerce/payments",
+        "trace_id": "a0000000000000000000000000000031",
+        "span_id": "a000000000000002",
+        "parent_span_id": "a000000000000001",
+        "at": "2026-01-15T10:00:40+00:00",
+        "operation": "POST /authorise",
+        "duration_ms": 880,
+        "http_status": 503
+      }
+    ]
+  },
+  {
+    "id": "I05",
+    "target_id": "aks-a/commerce/checkout",
+    "coverage": "partial",
+    "window": {
+      "start": "2026-01-15T10:00:00+00:00",
+      "end": "2026-01-15T10:02:00+00:00"
+    },
+    "deployments": {
+      "aks-a/commerce/checkout": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "metadata": {
+          "name": "checkout",
+          "namespace": "commerce",
+          "uid": "bc563615-497e-585e-93f2-98f2b6c2aaff",
+          "resourceVersion": "700",
+          "generation": 4,
+          "labels": {
+            "app": "checkout"
+          },
+          "annotations": {}
+        },
+        "spec": {
+          "replicas": 1,
+          "selector": {
+            "matchLabels": {
+              "app": "checkout"
+            }
+          },
+          "template": {
+            "metadata": {
+              "labels": {
+                "app": "checkout"
+              }
+            },
+            "spec": {
+              "containers": [
+                {
+                  "name": "app",
+                  "image": "registry.example.invalid/checkout:rev-4"
+                }
+              ]
+            }
+          }
+        },
+        "status": {
+          "observedGeneration": 4,
+          "readyReplicas": 0,
+          "availableReplicas": 0,
+          "updatedReplicas": 1
+        }
+      }
+    },
+    "pods": [],
+    "events": [],
+    "spans": [],
+    "source_errors": [
+      {
+        "source": "kubernetes.pods",
+        "status": 403
+      },
+      {
+        "source": "traces",
+        "status": 503
+      }
+    ]
+  }
+]
